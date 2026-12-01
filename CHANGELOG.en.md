@@ -18,6 +18,14 @@ The scheme matches versioning of the public rules corpus [ElucidatingYourLLM](ht
 
 ---
 
+## [1.6.1] — 2026-12-01
+
+### Changed
+
+- The end of `STRUCTURE_GUIDE.md` and `STRUCTURE_GUIDE.en.md` now has one last-updated line — date and time only, without a "what changed" note and without previous-update lines. Change history lives in journals and git, not in date lines at the end of a file
+
+---
+
 ## [1.6.0] — 2026-10-22
 
 ### Added
